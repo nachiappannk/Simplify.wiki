@@ -1,10 +1,17 @@
 # Overview
-* Simplify could generate your balance sheet and all the related accounts for you. 
-* The following are the inputs that are needed by Simplify for this.
-1. Your previous period's balance sheet
-2. Your current period's journal
-3. Start date of your accounting period
-4. End date of your accounting period
+* Simplify could generate your balance sheet and all the related accounts for you.
+* The following are the steps that are needed to be done in Simplify for this.
+1. Launch the application by double clicking SimplifyUi.exe
+2. Make sure "Books Of Account" is chosen in the workflow selection
+3. Choose the excel file that contains the current periods journal
+4. Choose the sheet that contains the journal. (Once the excel file is chosen, then all the sheets in it are listed)
+5. Choose the excel file that contains the previous period's balance sheet
+6. Choose the sheet that contains the balance sheet
+7. Select starting date of the accounting period
+8. Select ending date of the accounting period
+9. Click on Generate button. The button is enabled when all the above steps are done.
+
+![](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BooksOfAccount.PNG)
 
 ## 1. previous period's balance sheet
 1. Simplify need your previous period's balance sheet to be stored in a excel sheet.
