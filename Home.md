@@ -1,5 +1,5 @@
 # Welcome to Simplify
-* Simplify is a tool to compute financial statements.
+* Simplify is a tool that will simplify your financial book keeping.
 * The statement it computes are
 1. Trial Balance
 2. Profit and Loss Statement
