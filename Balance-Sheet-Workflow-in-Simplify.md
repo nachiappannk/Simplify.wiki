@@ -10,8 +10,9 @@
 7. Select starting date of the accounting period
 8. Select ending date of the accounting period
 9. Click on Generate button. The button is enabled when all the above steps are done.
-
-![Image: Books of Account Generation](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BooksOfAccount.PNG)
+### Image1: Books of Account Generation
+![](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BooksOfAccount.PNG)
+10. Once the output file is generated. The errors that in the process are displayed in the following page
 
 ## 1. previous period's balance sheet
 1. Simplify need your previous period's balance sheet to be stored in a excel sheet.
