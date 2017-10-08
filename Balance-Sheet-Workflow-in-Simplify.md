@@ -15,6 +15,6 @@
 6. The 3rd column is the "Liability & Equity"
 7. The 4th column is the "Total"
 8. The Equity accounts are differentiated from the liability accounts by adding (E) at the end of the account name.
-9. 
+9. Simplify reads all rows in the sheet for financial data and it ignores rows that do not have a serial number. This becomes useful for adding the total row.
 
 
