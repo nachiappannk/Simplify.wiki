@@ -18,4 +18,5 @@
 9. The Equity accounts are differentiated from the liability accounts by adding (E) at the end of the account name.
 10. Simplify reads all rows in the sheet for financial data and it ignores rows that do not have a serial number. This becomes useful for adding the total row.
 
+![](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BalanceSheet.png)
 
