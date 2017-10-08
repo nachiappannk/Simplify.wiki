@@ -12,6 +12,7 @@
 9. Click on Generate button. The button is enabled when all the above steps are done.
 
 ![](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BooksOfAccount.PNG)
+### Image: Books of Account Generation
 
 ## 1. previous period's balance sheet
 1. Simplify need your previous period's balance sheet to be stored in a excel sheet.
