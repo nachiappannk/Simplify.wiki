@@ -1,11 +1,7 @@
 # Welcome to Simplify
-* Simplify is a tool that will simplify your financial book keeping.
-* The statement it computes are
-1. Trial Balance
-2. Profit and Loss Statement
-3. Capital Account Statement
-4. Balance Sheet
-5. Capital Gains Statement
-* You can maintain your data in excel. Simplify reads theses and generates statements you want
+* Simplify is a software that will simplify your financial book keeping.
+* Simplify has two work flows.
+1. Compute balance sheet and related statements.
+2. Compute capital gains.
 
 
