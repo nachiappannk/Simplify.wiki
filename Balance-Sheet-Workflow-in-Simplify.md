@@ -12,7 +12,7 @@
 9. Click on Generate button. The button is enabled when all the above steps are done.
 ### Image 1: Books of Account Generation
 ![](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BooksOfAccount.PNG)
-10. Once the output file is generated. The errors that in the process are displayed in the following page
+10. Once the output file is generated. The errors that in the process are displayed.
 ### Image 2: Error message
 ![](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BooksOfAccountErrorMessages.png)
 
