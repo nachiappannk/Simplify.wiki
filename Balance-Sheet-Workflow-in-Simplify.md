@@ -1,4 +1,4 @@
-# Overview
+# 1. Overview
 * Simplify could generate your balance sheet and all the related accounts for you.
 * The following are the steps that are needed to be done in Simplify for this.
 1. Launch the application by double clicking SimplifyUi.exe
@@ -16,7 +16,7 @@
 ### Image 2: Error message
 ![](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BooksOfAccountErrorMessages.png)
 
-## 1. previous period's balance sheet
+## 1.1. Balance Sheet Format
 1. Simplify need your previous period's balance sheet to be stored in a excel sheet.
 2. The first row of the excel sheet has to be headings of the balance sheet
 3. The data has to be from the second row on wards
@@ -28,5 +28,6 @@
 9. The Equity accounts are differentiated from the liability accounts by adding (E) at the end of the account name.
 10. Simplify reads all rows in the sheet for financial data and it ignores rows that do not have a serial number. This becomes useful for adding the total row.
 
+### Image 3: Balance Sheet Format
 ![](https://github.com/nachiappannk/Simplify/blob/master/Simplify/Documentation/BalanceSheet.png)
 
